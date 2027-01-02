@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blaise-pixel.github.io/tuyisenge-blaise-website/sitemap.xml
